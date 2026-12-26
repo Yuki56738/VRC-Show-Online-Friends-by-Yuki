@@ -20,7 +20,7 @@ logging.getLogger('urllib3').setLevel(logging.INFO)
 logging.getLogger('urllib3.connectionpool').setLevel(logging.DEBUG)
 logging.getLogger('requests').setLevel(logging.DEBUG)
 
-API_USER_AGENT = "VRC-Show-Online-Friends/0.1 contact@yukiito.dev"
+API_USER_AGENT = "VRC-Show-Online-Friends-By-Yuki/0.1 contact@yukiito.dev"
 
 
 def main():
